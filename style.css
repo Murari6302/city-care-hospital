@@ -1,0 +1,75 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f8ff;
+}
+
+header {
+    background-color: #0077a8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:focus-visible {
+    outline: 3px solid orange;
+}
+
+main {
+    width: 80%;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+article {
+    background-color: #e6f5ff;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+input:focus-visible, select:focus-visible,
+button:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 2px;
+}
+
+button {
+    background-color: #0077a8;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #0077a8;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

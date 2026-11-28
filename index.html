@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>City Care Hospital</h1>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#appointment">Appointment</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <article>
+            <h3>Cardiology</h3>
+            <p>Heart treatment services.</p>
+        </article>
+        <article>
+            <h3>Neurology</h3>
+            <p>Brain and nervous system care.</p>
+        </article>
+    </section>
+
+    <section id="doctors">
+        <h2>Our Doctors</h2>
+        <article>
+            <h3>Dr. Ravi</h3>
+            <p>Cardiologist</p>
+        </article>
+        <article>
+            <h3>Dr. Priya</h3>
+            <p>Neurologist</p>
+        </article>
+    </section>
+
+    <section id="appointment">
+        <h2>Book an Appointment</h2>
+
+        <form id="appointmentForm">
+
+            <label for="name">Patient Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" required>
+
+            <label for="date">Appointment Date:</label>
+            <input type="date" id="date" required>
+
+            <label for="department">Department:</label>
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+            </select>
+
+            <button type="submit">Submit</button>
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 City Care Hospital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
